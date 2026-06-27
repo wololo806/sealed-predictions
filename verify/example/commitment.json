@@ -1,0 +1,9 @@
+{
+  "match_number": 49,
+  "match_id": "49000000-0000-0000-0000-000000000049",
+  "kickoff_utc": "2026-06-29T19:00:00Z",
+  "sealed_at_utc": "2026-06-29T18:45:00Z",
+  "prediction_count": 3,
+  "algorithm": "sha256-canonical-json-v1",
+  "sha256": "3d76198e311bb2563d47aa962d3eb5db19fc93b32674bf7b9d4738b9a1882cce"
+}
